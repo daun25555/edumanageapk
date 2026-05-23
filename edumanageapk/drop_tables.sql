@@ -1,0 +1,1 @@
+SET FOREIGN_KEY_CHECKS = 0; DROP TABLE IF EXISTS voting_osis, absensi, nilai, jadwal_pelajaran, mata_pelajaran, siswa, kelas, guru, pengumuman, kandidat_osis, kalender_akademik, profil_sekolah, users; SET FOREIGN_KEY_CHECKS = 1;
